@@ -3,33 +3,34 @@
     "slug": "gear-reviews",
     "name": "Camera Gear Reviews",
     "keywords": [
-      "best camera gear reviews",
-      "camera gear reviews review",
-      "camera gear reviews buying guide",
-      "top rated camera gear reviews",
-      "how to choose camera gear reviews"
+      "best mirrorless camera",
+      "camera lens review",
+      "tripod review",
+      "camera bag comparison",
+      "budget camera guide",
+      "first camera buying guide"
     ]
   },
   {
     "slug": "photography-guides",
     "name": "Photography Guides",
     "keywords": [
-      "best photography guides",
-      "photography guides review",
-      "photography guides buying guide",
-      "top rated photography guides",
-      "how to choose photography guides"
+      "photography basics",
+      "exposure triangle explained",
+      "portrait photography tips",
+      "landscape photography guide",
+      "low light photography tips"
     ]
   },
   {
     "slug": "editing-tutorials",
     "name": "Editing Tutorials",
     "keywords": [
-      "best editing tutorials",
-      "editing tutorials review",
-      "editing tutorials buying guide",
-      "top rated editing tutorials",
-      "how to choose editing tutorials"
+      "lightroom tutorials",
+      "photo editing workflow",
+      "photoshop basics",
+      "raw editing guide",
+      "color grading photos"
     ]
   }
 ]
