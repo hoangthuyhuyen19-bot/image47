@@ -32,5 +32,27 @@
       "raw editing guide",
       "color grading photos"
     ]
+  },
+  {
+    "slug": "phone-photography-guides",
+    "name": "Phone Photography",
+    "keywords": [
+      "phone photography tips",
+      "best phone camera settings",
+      "iphone photography guide",
+      "android camera tips",
+      "phone editing apps"
+    ]
+  },
+  {
+    "slug": "photo-business",
+    "name": "Photography Business",
+    "keywords": [
+      "how to sell photos",
+      "photography pricing guide",
+      "stock photography guide",
+      "photo licensing basics",
+      "photography portfolio clients"
+    ]
   }
 ]

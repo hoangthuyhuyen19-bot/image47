@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'editing-tutorials',
       description: 'Editing Tutorials articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Phone Photography',
+      slug: 'phone-photography-guides',
+      description: 'Phone Photography articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Photography Business',
+      slug: 'photo-business',
+      description: 'Photography Business articles and buying advice',
+    },
   ],
 };
 
