@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["camera", "mirrorless", "beginner", "review"]
 rating: 4.6
 price: "from £579"
-featuredImage: "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxwaG90b2dyYXBoZXIlMjBjYW1lcmF8ZW58MHwwfHx8MTc5NjkxNzM1Mnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gear-reviews/seed_d878de135d.jpg"
 pinned: true
 ---
 

@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["bags", "gear", "review", "carry"]
 rating: 4.1
 price: "from £60"
-featuredImage: "https://images.unsplash.com/photo-1582994254571-52c62d96ebab?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxjYW1lcmElMjBsZW5zJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjkxODg4MXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gear-reviews/seed_1d02f5fc2a.jpg"
 ---
 
 # Camera Bags: The One-Bag Answer for Most Photographers

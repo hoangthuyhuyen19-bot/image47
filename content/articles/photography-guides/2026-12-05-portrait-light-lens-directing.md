@@ -6,7 +6,7 @@ category: "photography-guides"
 author: "Image47 Studio"
 date: "2026-12-05"
 tags: ["portraits", "lighting", "tutorial"]
-featuredImage: "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxjYW1lcmElMjBsZW5zJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjkxODg4MXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/photography-guides/seed_02ba03a0b3.jpg"
 ---
 
 # Portrait Photography: Light, Lens and the Three Directing Phrases

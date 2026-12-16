@@ -6,7 +6,7 @@ category: "phone-photography-guides"
 author: "Image47 Studio"
 date: "2026-12-01"
 tags: ["phone photography", "tips", "mobile"]
-featuredImage: "https://images.unsplash.com/photo-1533158307587-828f0a76ef46?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxwaG90b2dyYXBoeSUyMHByaW50aW5nJTIwcGhvdG9zfGVufDB8MHx8fDE3OTY5MjE5MDV8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/phone-photography-guides/seed_3fe54fd61c.jpg"
 ---
 
 # Phone Photography: 10 Tips That Actually Matter

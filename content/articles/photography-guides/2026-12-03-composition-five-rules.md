@@ -6,7 +6,7 @@ category: "photography-guides"
 author: "Image47 Studio"
 date: "2026-12-03"
 tags: ["composition", "fundamentals", "tutorial"]
-featuredImage: "https://images.unsplash.com/photo-1512790182412-b19e6d62bc39?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjYW1lcmElMjBsZW5zJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjkxODg4MXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/photography-guides/seed_729f6f6cc2.jpg"
 ---
 
 # Composition: The Five Rules That Do the Work

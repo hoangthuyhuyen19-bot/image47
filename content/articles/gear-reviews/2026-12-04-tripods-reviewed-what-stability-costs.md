@@ -8,7 +8,7 @@ date: "2026-12-04"
 tags: ["tripods", "gear", "review", "support"]
 rating: 4.3
 price: "from £70"
-featuredImage: "https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxjYW1lcmElMjBsZW5zJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjkxODg4MXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gear-reviews/seed_1715a3012f.jpg"
 ---
 
 # Tripods Reviewed: What Stability Actually Costs

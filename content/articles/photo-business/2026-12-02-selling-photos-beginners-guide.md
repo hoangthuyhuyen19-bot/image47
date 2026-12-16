@@ -6,7 +6,7 @@ category: "photo-business"
 author: "Image47 Studio"
 date: "2026-12-02"
 tags: ["selling photos", "business", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1531845116688-48819b3b68d9?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxwaG90b2dyYXBoeSUyMHByaW50aW5nJTIwcGhvdG9zfGVufDB8MHx8fDE3OTY5MjE5MDV8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/photo-business/seed_abb8da33a6.jpg"
 ---
 
 # Selling Your Photos: A Beginner's Guide

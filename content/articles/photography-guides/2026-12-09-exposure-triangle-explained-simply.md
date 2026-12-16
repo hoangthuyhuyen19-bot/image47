@@ -6,7 +6,7 @@ category: "photography-guides"
 author: "Image47 Studio"
 date: "2026-12-09"
 tags: ["exposure", "beginner", "tutorial", "fundamentals"]
-featuredImage: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxwaG90b2dyYXBoZXIlMjBjYW1lcmF8ZW58MHwwfHx8MTc5NjkxNzM1Mnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/photography-guides/seed_7cb68bde77.jpg"
 ---
 
 # The Exposure Triangle, Finally Explained Simply
