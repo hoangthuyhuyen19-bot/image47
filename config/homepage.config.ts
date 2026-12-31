@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["gear","review"],
-    guides: ["photography","guide","editing"],
+    destinations: ["gear-review","comparison","phone-photography"],
+    guides: ["guide","editing","photography"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Photography Guides & Gear Reviews',
-    heroFallbackDescription: 'Gear reviews, shooting guides and editing tutorials for working photographers.',
-    heroCtaText: 'Read More',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Image47.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Through The Lens',
-    featuredTitle: 'Featured Shoots',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Kit',
-    destinationsTitle: 'Camera Gear Reviews',
-    destinationsSubtitle: 'Cameras, lenses and kit, compared',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Gear Comparisons tested side by side, priced honestly',
 
-    guidesEyebrow: 'Shoot',
-    guidesTitle: 'Photography Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Developing',
-    emptyStateDescription: 'New guides are in the dark room — back shortly.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Make Better Photos',
-    newsletterDescription: 'Gear reviews and shooting tips, monthly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

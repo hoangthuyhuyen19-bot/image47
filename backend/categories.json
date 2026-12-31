@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "gear-reviews",
-    "name": "Camera Gear Reviews",
-    "keywords": [
-      "best mirrorless camera",
-      "camera lens review",
-      "tripod review",
-      "camera bag comparison",
-      "budget camera guide",
-      "first camera buying guide"
-    ]
-  },
-  {
-    "slug": "photography-guides",
-    "name": "Photography Guides",
-    "keywords": [
-      "photography basics",
-      "exposure triangle explained",
-      "portrait photography tips",
-      "landscape photography guide",
-      "low light photography tips"
-    ]
-  },
-  {
-    "slug": "editing-tutorials",
-    "name": "Editing Tutorials",
-    "keywords": [
-      "lightroom tutorials",
-      "photo editing workflow",
-      "photoshop basics",
-      "raw editing guide",
-      "color grading photos"
-    ]
-  },
-  {
-    "slug": "phone-photography-guides",
-    "name": "Phone Photography",
-    "keywords": [
-      "phone photography tips",
-      "best phone camera settings",
-      "iphone photography guide",
-      "android camera tips",
-      "phone editing apps"
-    ]
-  },
-  {
-    "slug": "photo-business",
-    "name": "Photography Business",
-    "keywords": [
-      "how to sell photos",
-      "photography pricing guide",
-      "stock photography guide",
-      "photo licensing basics",
-      "photography portfolio clients"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "cameras and photography gear",
+  "rss_sources": [
+    "https://petapixel.com/feed/",
+    "https://fstoppers.com/feed",
+    "https://digital-photography-school.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "gear-reviews",
+      "name": "Gear Reviews",
+      "keywords": [
+        "camera honest review",
+        "lens review worth it",
+        "best budget camera",
+        "mirrorless review comparison",
+        "camera for beginners review"
+      ]
+    },
+    {
+      "slug": "gear-comparisons",
+      "name": "Gear Comparisons",
+      "keywords": [
+        "camera vs camera comparison",
+        "sony vs canon comparison",
+        "prime vs zoom comparison",
+        "dslr vs mirrorless comparison",
+        "lens brand comparison"
+      ]
+    },
+    {
+      "slug": "photography-guides",
+      "name": "Photography Guides",
+      "keywords": [
+        "photography basics guide",
+        "exposure triangle guide",
+        "composition guide",
+        "low light photography guide",
+        "editing workflow guide"
+      ]
+    },
+    {
+      "slug": "editing-tutorials",
+      "name": "Editing Tutorials",
+      "keywords": [
+        "photo editing software comparison",
+        "lightroom alternatives comparison",
+        "editing tutorial for beginners",
+        "raw vs jpeg editing",
+        "mobile editing app comparison"
+      ]
+    },
+    {
+      "slug": "phone-photography-guides",
+      "name": "Phone Photography",
+      "keywords": [
+        "phone camera tips guide",
+        "best phone camera comparison",
+        "phone vs camera comparison",
+        "phone photography accessories",
+        "phone camera settings guide"
+      ]
+    }
+  ]
+}

@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'Camera Gear Reviews',
+      name: 'Gear Reviews',
       slug: 'gear-reviews',
-      description: 'Camera Gear Reviews articles and buying advice',
+      description: 'Cameras and lenses reviewed by working photographers',
     },
     {
       id: 'category-2',
-      name: 'Photography Guides',
-      slug: 'photography-guides',
-      description: 'Photography Guides articles and buying advice',
+      name: 'Gear Comparisons',
+      slug: 'gear-comparisons',
+      description: 'Camera systems compared head to head',
     },
     {
       id: 'category-3',
-      name: 'Editing Tutorials',
-      slug: 'editing-tutorials',
-      description: 'Editing Tutorials articles and buying advice',
+      name: 'Photography Guides',
+      slug: 'photography-guides',
+      description: 'Skills that outlast any camera upgrade',
     },
     {
       id: 'category-4',
-      name: 'Phone Photography',
-      slug: 'phone-photography-guides',
-      description: 'Phone Photography articles and buying advice',
+      name: 'Editing Tutorials',
+      slug: 'editing-tutorials',
+      description: 'Editing software and techniques compared',
     },
     {
       id: 'category-5',
-      name: 'Photography Business',
-      slug: 'photo-business',
-      description: 'Photography Business articles and buying advice',
+      name: 'Phone Photography',
+      slug: 'phone-photography-guides',
+      description: 'Getting the most from the camera you already own',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
