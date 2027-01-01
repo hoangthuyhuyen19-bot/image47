@@ -11,7 +11,7 @@ export const siteConfig: SiteConfig = {
 
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://image47.co.uk',
 
-  contactEmail: 'contact@example.com',
+  contactEmail: 'info@image47.co.uk',
 
   categories: [
     {
